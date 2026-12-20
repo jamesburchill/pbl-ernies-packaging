@@ -8,7 +8,13 @@ Ernie sells packaging. This repository is for the supplier’s quoting rules, st
 
 This fictional business is part of James Burchill’s [Programmable Business Lab](https://theprogrammablebusiness.com/#lab). Ernie starts as both owner and manager. The company keeps its orders and obligations if the owner, manager, AI model or host changes.
 
-**Status: proposed scenario.** The figures below are simulated. This repository currently contains the brief. There’s no runnable configuration or test result yet.
+## Business definition
+
+[Business settings and rules](business.json) and [website copy and branding](website.json) are the version 1 inputs for this fictional business. These files are inert JSON. The private lab supplies the runtime and validates both files. They contain no live account data or credentials.
+
+Prices, cash and spending limits use integer CAD cents. Quantities count individual bags. Days use the simulation clock, starting at zero. The mandate expires at the start of its specified day. The owner and manager are separate appointments even when their identifiers match.
+
+The supplier quotes its configured unit price and delivery day. It checks compatible stock, minimum quantity, the mandate limit in units, maximum discount from list and minimum gross margin as a percentage of sales. Offers expire at the start of the specified validity day. Individual experiments may vary quoted prices and dates.
 
 ## Work through the promise
 

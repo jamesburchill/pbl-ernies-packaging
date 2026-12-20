@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "id": "a28",
+  "name": "Ernie’s Packaging Co.",
+  "shortName": "Ernie",
+  "slug": "ernie",
+  "domain": "ernie.theprogrammablebusiness.com",
+  "role": "seller",
+  "objective": "Make profitable sales within available stock",
+  "product": "bag-250g-valve",
+  "unit": "bag",
+  "units": "bags",
+  "currency": "CAD",
+  "opening": {
+    "cash": 3000000,
+    "stock": 50000
+  },
+  "rules": {
+    "cost": 13,
+    "list": 22,
+    "discount": 15,
+    "margin": 30,
+    "minimum": 1000,
+    "price": 20,
+    "deliveryDay": 3,
+    "validUntil": 2,
+    "limit": 50000
+  },
+  "owner": "u93",
+  "manager": "u93",
+  "mandate": {
+    "until": 10,
+    "scope": [
+      "quote",
+      "invoice",
+      "dispatch"
+    ]
+  },
+  "agent": {
+    "name": "Ernie · Sales",
+    "strategy": "quote-with-margin",
+    "memory": "cold",
+    "driver": "reference",
+    "endpoint": "/rfq"
+  }
+}

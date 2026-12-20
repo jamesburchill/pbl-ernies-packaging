@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "ink": "#113b34",
+  "paper": "#f3f4e7",
+  "accent": "#b8db58",
+  "category": "Coffee packaging",
+  "headline": [
+    "A better bag",
+    "for beans."
+  ],
+  "intro": "A stand-up pouch for freshly roasted coffee. The one-way valve lets gas escape while the coffee rests on the shelf.",
+  "item": "Valve pouch",
+  "size": "250 g capacity",
+  "heading": "From quote to dock",
+  "detail": "Tell us how many bags you need. Our representative checks the product and quantity, then quotes a unit price and a delivery day. An accepted order reserves stock.",
+  "action": "Request a quote",
+  "brand": "Ernie’s",
+  "tag": "VALVE POUCH",
+  "weight": "250 G",
+  "theme": "stack"
+}
